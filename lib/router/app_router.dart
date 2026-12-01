@@ -1,5 +1,8 @@
+import 'package:movielog/screens/about_screen.dart';
 import 'package:movielog/screens/favorites_screen.dart';
 import 'package:movielog/screens/movie_search_screen.dart';
+import 'package:movielog/service/app_info_sercive.dart';
+import 'package:movielog/view_models/about_view_model.dart';
 import 'package:movielog/view_models/favorites_view_model.dart';
 import 'package:movielog/view_models/paged_movies_view_model.dart';
 import 'package:go_router/go_router.dart';
@@ -99,6 +102,14 @@ class AppRouter {
             path: '/my',
             builder: (context, state) => const MyProfileScreen(),
             routes: [
+              GoRoute(
+                path: 'about',
+                parentNavigatorKey: rootNavigatorKey,
+                builder: (context, state) => ChangeNotifierProvider(
+                  create: (_) => AboutViewModel(AppInfoService())..load(),
+                  child: const AboutScreen(),
+                ),
+              ),
               GoRoute(
                 path: 'profile/edit',
                 parentNavigatorKey: rootNavigatorKey,
