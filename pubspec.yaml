@@ -53,6 +53,8 @@ dev_dependencies:
   # package. See that file for information about deactivating specific lint
   # rules and activating additional ones.
   flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4 # 버전은 dart pub add가 적어 준 값을 그대로 둡니다.
+  flutter_native_splash: ^2.4.8
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
@@ -101,3 +103,15 @@ flutter:
     - family: Manrope
       fonts:
         - asset: assets/fonts/Manrope-VariableFont_wght.ttf
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logos/movielog_logo.png"
+  remove_alpha_ios: true
+
+flutter_native_splash:
+  color: "#FAF9F5"
+  image: assets/logos/movielog_logo.png
+  android_12:
+    color: "#FAF9F5"
