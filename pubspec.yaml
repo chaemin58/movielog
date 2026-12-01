@@ -42,6 +42,9 @@ dependencies:
   dio: ^5.11.1
   provider: ^6.1.5+1
   flutter_secure_storage: ^11.2.0
+  package_info_plus: ^10.2.2
+  dev: ^1.0.0
+  flutter_launcher_icons: ^0.14.4
 
 dev_dependencies:
   flutter_test:
@@ -53,7 +56,6 @@ dev_dependencies:
   # package. See that file for information about deactivating specific lint
   # rules and activating additional ones.
   flutter_lints: ^6.0.0
-  flutter_launcher_icons: ^0.14.4 # 버전은 dart pub add가 적어 준 값을 그대로 둡니다.
   flutter_native_splash: ^2.4.8
 
 # For information on the generic Dart part of this file, see the
@@ -67,7 +69,7 @@ flutter:
   uses-material-design: true
 
   assets:
-    - .local.env
+    - .env
     - assets/images/posters/
     - assets/images/profile/
     - assets/icons/
