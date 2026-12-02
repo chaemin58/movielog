@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'app_colors.dart';
+import 'app_text_styles.dart';
 
 class AppTheme {
   static const double radius = 8;
@@ -22,28 +23,16 @@ class AppTheme {
       onSurface: AppColors.neutral900,
     ),
     textTheme: const TextTheme(
-      titleLarge: TextStyle(
-        fontSize: 28,
-        height: 36 / 28,
-        fontWeight: FontWeight.bold,
-      ),
-      titleMedium: TextStyle(
-        fontSize: 24,
-        height: 32 / 24,
-        fontWeight: FontWeight.w600,
-      ),
+      titleLarge: AppTextStyles.titleLarge,
+      titleMedium: AppTextStyles.titleMedium,
       bodyLarge: TextStyle(
         fontSize: 16,
         height: 24 / 16,
         letterSpacing: 0.5,
         fontWeight: FontWeight.normal,
       ),
-      bodyMedium: TextStyle(
-        fontSize: 14,
-        height: 20 / 14,
-        letterSpacing: 0.25,
-        fontWeight: FontWeight.normal,
-      ),
+      bodyMedium: AppTextStyles.bodyMedium,
+      bodySmall: AppTextStyles.bodySmall,
       labelLarge: TextStyle(
         fontSize: 14,
         height: 20 / 14,

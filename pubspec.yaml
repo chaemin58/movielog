@@ -109,11 +109,11 @@ flutter:
 flutter_launcher_icons:
   android: true
   ios: true
-  image_path: "assets/logos/movielog_logo.png"
+  image_path: "assets/logos/movielog_logo.svg"
   remove_alpha_ios: true
 
 flutter_native_splash:
   color: "#FAF9F5"
-  image: assets/logos/movielog_logo.png
+  image: assets/logos/movielog_logo.svg
   android_12:
     color: "#FAF9F5"
