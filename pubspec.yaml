@@ -42,6 +42,9 @@ dependencies:
   dio: ^5.11.1
   provider: ^6.1.5+1
   flutter_secure_storage: ^11.2.0
+  package_info_plus: ^10.2.2
+  dev: ^1.0.0
+  flutter_launcher_icons: ^0.14.4
 
 dev_dependencies:
   flutter_test:
@@ -53,6 +56,7 @@ dev_dependencies:
   # package. See that file for information about deactivating specific lint
   # rules and activating additional ones.
   flutter_lints: ^6.0.0
+  flutter_native_splash: ^2.4.8
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
@@ -65,7 +69,7 @@ flutter:
   uses-material-design: true
 
   assets:
-    - .local.env
+    - .env
     - assets/images/posters/
     - assets/images/profile/
     - assets/icons/
@@ -101,3 +105,15 @@ flutter:
     - family: Manrope
       fonts:
         - asset: assets/fonts/Manrope-VariableFont_wght.ttf
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logos/movielog_logo.svg"
+  remove_alpha_ios: true
+
+flutter_native_splash:
+  color: "#FAF9F5"
+  image: assets/logos/movielog_logo.svg
+  android_12:
+    color: "#FAF9F5"

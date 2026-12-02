@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
+import 'package:movielog/theme/app_colors.dart';
 import 'package:movielog/view_models/auth_view_model.dart';
 import 'package:movielog/widgets/common/common_app_bar.dart';
 import 'package:movielog/widgets/profile/favorite_genre_chip_container.dart';
@@ -18,8 +20,14 @@ class MyProfileScreen extends StatelessWidget {
 
     return Scaffold(
       appBar: CommonAppBar(
-        title: "내 프로필",
+        title: "마이페이지",
         actions: [
+          IconButton(
+            icon: const Icon(Icons.info_outline),
+            color: AppColors.primary600,
+            tooltip: '앱 정보',
+            onPressed: () => context.push('/my/about'),
+          ),
           TextButton(
             child: Text('로그아웃 하기'),
             onPressed: () async {

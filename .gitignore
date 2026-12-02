@@ -1,7 +1,7 @@
 # Miscellaneous
 # Local environment configuration
 .env
-.local.env
+.env
 
 *.class
 *.log
